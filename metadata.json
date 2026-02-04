@@ -1,0 +1,5 @@
+{
+  "name": "MyDays Test - Shared Alarms",
+  "description": "A collaborative alarm clock application for families. Synchronize alarms across devices and receive push notifications even when the app is closed using Firebase Cloud Messaging.",
+  "requestFramePermissions": []
+}
